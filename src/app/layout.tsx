@@ -54,6 +54,10 @@ export const metadata: Metadata = {
   creator: "Aayush Kumawat",
   publisher: "Aayush Kumawat",
 
+  verification: {
+  google: "M1zz5PEFo8cLsBdpT7Qif7G2uZEVHKlh2zp8a95l9sA",
+  },
+  
   alternates: {
     canonical: "/",
   },
