@@ -25,7 +25,7 @@ const structuredData = {
       description:
         "Computer Science student, entrepreneur and technology enthusiast.",
       jobTitle: "Computer Science Student",
-      alumniOf: {
+      affiliation: {
         "@type": "EducationalOrganization",
         name: "Government Polytechnic College, Jodhpur",
       },
@@ -35,6 +35,10 @@ const structuredData = {
         "Technology",
         "Programming",
       ],
+       sameAs: [
+    "https://www.linkedin.com/in/aayush-kumawat",
+    "https://github.com/AyTech-Solution"
+  ]
     },
   ],
 };
