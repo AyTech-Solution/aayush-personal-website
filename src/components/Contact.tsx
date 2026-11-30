@@ -11,7 +11,7 @@ const contactLinks = [
   {
     title: "GitHub",
     description: "Explore my code and projects",
-    href: "https://github.com/AyTech_Solution",
+    href: "https://github.com/AyTech-Solution",
     icon: Code2,
   },
   {
