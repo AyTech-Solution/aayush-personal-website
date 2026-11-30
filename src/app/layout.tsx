@@ -5,8 +5,6 @@ import "./globals.css";
 
 const siteUrl = "https://aayushkumawat.pages.dev";
 
-
-
 const structuredData = {
   "@context": "https://schema.org",
   "@graph": [
@@ -14,13 +12,21 @@ const structuredData = {
       "@type": "WebSite",
       "@id": `${siteUrl}/#website`,
       name: "Aayush Kumawat",
-      alternateName: ["Aayush", "Aayush Kumawat Portfolio"],
+      alternateName: [
+        "Aayush",
+        "Aayush Kumawat Portfolio",
+      ],
       url: `${siteUrl}/`,
+      publisher: {
+        "@id": `${siteUrl}/#person`,
+      },
+      inLanguage: "en-IN",
     },
     {
       "@type": "Person",
+      "@id": `${siteUrl}/#person`,
       name: "Aayush Kumawat",
-      url: siteUrl,
+      url: `${siteUrl}/`,
       image: `${siteUrl}/images/profile.jpg`,
       description:
         "Computer Science student, entrepreneur and technology enthusiast.",
@@ -34,16 +40,18 @@ const structuredData = {
         "Web Development",
         "Technology",
         "Programming",
+        "Artificial Intelligence",
       ],
-       sameAs: [
-    "https://www.linkedin.com/in/aayush-kumawat",
-    "https://github.com/AyTech-Solution"
-  ]
+      sameAs: [
+        "https://www.linkedin.com/in/aayush-kumawat",
+        "https://github.com/aytech_solution",
+      ],
+      mainEntityOfPage: {
+        "@id": `${siteUrl}/#website`,
+      },
     },
   ],
 };
-
-
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -72,9 +80,9 @@ export const metadata: Metadata = {
   publisher: "Aayush Kumawat",
 
   verification: {
-  google: "M1zz5PEFo8cLsBdpT7Qif7G2uZEVHKlh2zp8a95l9sA",
+    google: "M1zz5PEFo8cLsBdpT7Qif7G2uZEVHKlh2zp8a95l9sA",
   },
-  
+
   alternates: {
     canonical: "/",
   },
