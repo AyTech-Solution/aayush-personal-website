@@ -14,7 +14,7 @@ const structuredData = {
       "@type": "WebSite",
       "@id": `${siteUrl}/#website`,
       name: "Aayush Kumawat",
-      alternateName: ["Aayush", "Aayush Kumawat Portfolio", "aayushkumawat.pages.dev", "Aayush Kumar", "AyTech Solution", "CSwithAayush"],
+      alternateName: ["Aayush", "Aayush Kumawat Portfolio"],
       url: `${siteUrl}/`,
     },
     {
