@@ -5,7 +5,7 @@ const contactLinks = [
   {
     title: "LinkedIn",
     description: "Connect professionally",
-    href: "https://www.linkedin.com/in/aayush-kumar-ags",
+    href: "https://www.linkedin.com/in/aayush-kumawat",
     icon: BriefcaseBusiness,
   },
   {
