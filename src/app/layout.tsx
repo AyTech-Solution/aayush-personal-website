@@ -6,26 +6,39 @@ import "./globals.css";
 const siteUrl = "https://aayushkumawat.pages.dev";
 
 
-const personSchema = {
+
+const structuredData = {
   "@context": "https://schema.org",
-  "@type": "Person",
-  name: "Aayush Kumawat",
-  url: siteUrl,
-  image: `${siteUrl}/images/profile.jpg`,
-  description:
-    "Computer Science student, entrepreneur and technology enthusiast.",
-  jobTitle: "Computer Science Student",
-  alumniOf: {
-    "@type": "EducationalOrganization",
-    name: "Government Polytechnic College, Jodhpur",
-  },
-  knowsAbout: [
-    "Computer Science",
-    "Web Development",
-    "Technology",
-    "Programming",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": `${siteUrl}/#website`,
+      name: "Aayush Kumawat",
+      alternateName: ["Aayush", "Aayush Kumawat Portfolio"],
+      url: `${siteUrl}/`,
+    },
+    {
+      "@type": "Person",
+      name: "Aayush Kumawat",
+      url: siteUrl,
+      image: `${siteUrl}/images/profile.jpg`,
+      description:
+        "Computer Science student, entrepreneur and technology enthusiast.",
+      jobTitle: "Computer Science Student",
+      alumniOf: {
+        "@type": "EducationalOrganization",
+        name: "Government Polytechnic College, Jodhpur",
+      },
+      knowsAbout: [
+        "Computer Science",
+        "Web Development",
+        "Technology",
+        "Programming",
+      ],
+    },
   ],
 };
+
 
 
 export const metadata: Metadata = {
